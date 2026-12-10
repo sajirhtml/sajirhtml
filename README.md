@@ -1,9 +1,10 @@
 <img src="assets/pixel/banner.svg" alt="Sajir Hamid, full-stack developer. Animated pixel art of Dhaka at night under a ringed planet." width="100%">
 
 <p align="center">
+  <a href="https://portfolio-ten-pi-owlz10h32s.vercel.app/"><img src="assets/pixel/btn-portfolio.svg" alt="Portfolio" height="42"></a>&nbsp;
   <a href="mailto:sajirhtml@gmail.com"><img src="assets/pixel/btn-email.svg" alt="Email me" height="42"></a>&nbsp;
   <a href="https://www.linkedin.com/in/sajir-hamid-229b93322/"><img src="assets/pixel/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
-  <a href="https://drive.google.com/file/d/1kuaLkMYtZ7LIhJMTM8uj80V8N7vL23v3/view"><img src="assets/pixel/btn-resume.svg" alt="Resume" height="42"></a>
+  <a href="https://sajirhtml.github.io/resume/"><img src="assets/pixel/btn-resume.svg" alt="Resume" height="42"></a>
 </p>
 
 <table>

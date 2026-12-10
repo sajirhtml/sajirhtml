@@ -331,6 +331,7 @@ const ICONS = {
   mail: ['xxxxxxxxx', 'xx.....xx', 'x.x...x.x', 'x..x.x..x', 'x...x...x', 'x.......x', 'xxxxxxxxx'],
   linkedin: ['xx.......', 'xx.......', '.........', 'xx.xxxxx.', 'xx.xx..xx', 'xx.xx..xx', 'xx.xx..xx'],
   resume: ['.xxxxx...', '.x...xx..', '.x.xx.xx.', '.x.....x.', '.x.xxx.x.', '.x.....x.', '.xxxxxxx.'],
+  globe: ['..xxxxx..', '.x..x..x.', 'x..x.x..x', 'xxxxxxxxx', 'x..x.x..x', '.x..x..x.', '..xxxxx..'],
 }
 
 // ---------------------------------------------------------------- intro planet
@@ -619,6 +620,7 @@ banner()
 button('btn-email.svg', 'EMAIL', ICONS.mail, C.pink)
 button('btn-linkedin.svg', 'LINKEDIN', ICONS.linkedin, C.cyan)
 button('btn-resume.svg', 'RESUME', ICONS.resume, C.yellow)
+button('btn-portfolio.svg', 'PORTFOLIO', ICONS.globe, C.violet)
 introPlanet()
 divider()
 covers()
