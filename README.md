@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Sajir Hamid, full-stack developer. I build web apps end to end, from the database to the pixels." width="100%">
 
-I'm a computer science student who likes shipping things people can actually open and use: a searchable atlas of 34,000+ bacterial records, a fast Google Drive downloader, and a live flight tracker on a 3D globe.
+I'm a computer science student and full-stack developer who turns everyday problems into clean, reliable software. I care about readable code, thoughtful design and finishing what I start.
 
 **Open to full-stack developer roles and internships.** Reach me at [sajirhtml@gmail.com](mailto:sajirhtml@gmail.com).
 
@@ -8,57 +8,40 @@ I'm a computer science student who likes shipping things people can actually ope
 
 ## Featured work
 
-### 🧫 [BDBac Atlas](https://github.com/sajirhtml/bdbac-atlas)
+### 📚 [BookSwap](https://github.com/sajirhtml/BookSwap)
 
-**34,333 public bacterial records from Bangladesh, made searchable**, with the host, source, place and year recovered where possible.
+**A campus marketplace where students sell or swap textbooks.** A three-person team project; my part was the database schema, accounts, listings, photo uploads and wishlist.
 
-[**Visit the live site →**](https://bdbac-atlas.pages.dev)
+<a href="https://github.com/sajirhtml/BookSwap"><img src="assets/bookswap.jpg" alt="BookSwap browse page with search filters and a grid of textbooks for sale" width="100%"></a>
 
-<a href="https://bdbac-atlas.pages.dev"><img src="assets/bdbac-atlas.jpg" alt="BDBac Atlas home page with a search box and a petri-dish chart of ten bacterial species" width="100%"></a>
+- Search by title, author or course code, with price and condition filters
+- Buy or swap offers that sellers can accept or decline
+- Layered REST API (routes, controllers, models) over a relational schema
 
-- Python pipeline turns NCBI data into a seeded MongoDB database and a static summary
-- Read-only Express API with filtering, paging, CSV export and rate limiting
-- Overview pages load from static data, so they stay fast while the free API server wakes up
-
-`React` `Vite` `Express` `MongoDB` `Python` `Cloudflare Pages` `Render`
+`React` `Node.js` `Express` `MySQL` `JWT`
 
 ---
 
-### ⚡ [drive-dl](https://github.com/sajirhtml/drive-dl)
+### 📦 [Steadfast Courier System](https://github.com/sajirhtml/Steadfast-System)
 
-**Paste a Google Drive link, get the whole folder, fast.** A Python command-line tool and an installable web app.
+**Takes an online shop's order from chat message to doorstep.** It runs entirely inside Google Sheets, with no server and no hosting bill.
 
-[**Try the live demo →**](https://sajirhtml.github.io/drive-dl/web/?link=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1JLDWWbwl3rS0xtJ758ChVvNtPvDb3DvA)
+<a href="https://github.com/sajirhtml/Steadfast-System"><img src="assets/steadfast-flow.svg" alt="Workflow: an order is pasted into the sheet, parsed into columns, sent to the courier, then tracked until delivery" width="100%"></a>
 
-<a href="https://github.com/sajirhtml/drive-dl"><img src="assets/drive-dl.png" alt="drive-dl web page listing the files in a shared Google Drive folder" width="55%"></a>
+- Turns one pasted line into a complete order with a sequential ID
+- Books the parcel through the Steadfast courier API in one click
+- Syncs delivery statuses for every open order at once
 
-- Splits large files into byte ranges and downloads them in parallel
-- Retries failed pieces; the command-line tool resumes interrupted downloads
-- Automated tests run in GitHub Actions
-
-`Python` `JavaScript` `PWA` `Google Drive API` `GitHub Actions`
-
----
-
-### ✈️ [Earth Pulse](https://github.com/sajirhtml/earth-pulse)
-
-**Live air traffic on a 3D globe.** A three-person course project; I built the flight-tracking module and the shared foundation (map, accounts and plug-in layer system).
-
-<a href="https://github.com/sajirhtml/earth-pulse"><img src="assets/earth-pulse.jpg" alt="Earth Pulse showing live aircraft over Bangladesh with flight details in side panels" width="100%"></a>
-
-- Search for a flight and follow it live, save a watchlist, replay where an aircraft has been
-- Traffic charts for saved regions and notifications when a watched aircraft becomes active
-- Cookie-based sign-in with user and admin roles
-
-`React` `MapLibre GL` `Express` `Prisma` `MySQL` `JWT`
+`JavaScript` `Google Apps Script` `REST API` `Google Sheets`
 
 ## More projects
 
 | Project | What it is | Built with |
 |---|---|---|
-| [**BookSwap**](https://github.com/sajirhtml/BookSwap) | Campus textbook marketplace, built with a teammate. My part: accounts, listings, photo uploads, wishlist. | React, Express, MySQL |
+| [**BDBac Atlas**](https://github.com/sajirhtml/bdbac-atlas) · [live](https://bdbac-atlas.pages.dev) | Searchable atlas of 34,000+ bacterial records from Bangladesh. | React, Express, MongoDB, Python |
+| [**drive-dl**](https://github.com/sajirhtml/drive-dl) · [demo](https://sajirhtml.github.io/drive-dl/web/?link=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1JLDWWbwl3rS0xtJ758ChVvNtPvDb3DvA) | Fast Google Drive folder downloader with parallel downloads. | Python, JavaScript |
+| [**Earth Pulse**](https://github.com/sajirhtml/earth-pulse) | Live flight tracker on a 3D globe (team project; I built the flight module and shared foundation). | React, MapLibre, Express, MySQL |
 | [**DevPulse**](https://github.com/sajirhtml/devpulse) | REST API for tracking bugs and feature requests, with role-based access. | TypeScript, Express, PostgreSQL |
-| [**Steadfast Courier System**](https://github.com/sajirhtml/Steadfast-System) | Order management and courier dispatch for small online shops. | Google Apps Script, Sheets |
 
 ## Toolbox
 
@@ -76,3 +59,7 @@ I'm a computer science student who likes shipping things people can actually ope
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+
+**Automation**<br>
+![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
