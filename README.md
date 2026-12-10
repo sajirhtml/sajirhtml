@@ -82,11 +82,11 @@ Paste a Google Drive link and get the whole folder, fast. Large files download i
 
 <a href="https://github.com/sajirhtml/devpulse"><img src="assets/pixel/cover-devpulse.svg" alt="DevPulse: track bugs and features" width="100%"></a>
 
-A REST API where software teams report bugs, request features and track them to done. It has sign-up and login, and roles that control who can edit or delete each issue.
+A REST API where software teams report bugs, request features and track them to done. It has sign-up and login, roles that control who can edit or delete each issue, and interactive docs where you can try every endpoint in the browser. 39 automated tests run on every push.
 
-`TypeScript` `Express` `PostgreSQL` `JWT`
+`TypeScript` `Express` `PostgreSQL` `JWT` `OpenAPI`
 
-**[View code](https://github.com/sajirhtml/devpulse)**
+**[Try the live API](https://devpulse-api-x899.onrender.com/docs)** &nbsp;·&nbsp; **[View code](https://github.com/sajirhtml/devpulse)**
 
 <br>
 
