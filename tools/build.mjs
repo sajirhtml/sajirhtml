@@ -581,27 +581,37 @@ function covers() {
 }
 
 // ---------------------------------------------------------------- toolbox
+// rough rendered width of a pill label at font-size 25
+const pillText = s => [...s].reduce((n, ch) =>
+  n + (/[MWmw]/.test(ch) ? 21 : /[A-Z]/.test(ch) ? 16 : /[ijlt.\/ I]/.test(ch) ? 7 : 13), 0)
+
 function toolbox() {
   const rows = [
-    ['FRONTEND', C.pink, ['React', 'TypeScript', 'JavaScript', 'Tailwind']],
-    ['BACKEND', C.orange, ['Node.js', 'Express', 'Python', 'Java', 'C']],
-    ['DATA', C.cyan, ['MySQL', 'PostgreSQL', 'MongoDB', 'Prisma']],
-    ['TOOLS', C.violet, ['Git', 'Linux', 'REST APIs', 'Apps Script']],
+    ['LANGUAGE', C.cream, ['TypeScript', 'JavaScript', 'Python', 'Java', 'C']],
+    ['FRONTEND', C.pink, ['React', 'Next.js', 'Vite', 'TanStack Query', 'Zod', 'Recharts']],
+    ['STYLING', C.yellow, ['Tailwind', 'shadcn/ui', 'daisyUI', 'HTML/CSS']],
+    ['BACKEND', C.orange, ['Node.js', 'Express', 'FastAPI', 'Django', 'Flask', 'WebSockets', 'REST APIs']],
+    ['DATA', C.cyan, ['MySQL', 'PostgreSQL', 'MongoDB', 'Prisma', 'Firebase']],
+    ['DEVOPS', C.lilac, ['Docker', 'GitHub Actions', 'Vercel', 'Render', 'Netlify', 'Linux']],
+    ['AI', C.rose, ['LLM APIs', 'RAG', 'AI coding agents']],
+    ['TOOLS', C.violet, ['Git', 'Vitest', 'Jest', 'Postman', 'Figma', 'Apps Script']],
   ]
-  const W = 800, rowH = 66, H = rows.length * rowH + 24
-  let body = ''
-  rows.forEach(([group, colour, items], r) => {
-    const y = 18 + r * rowH
+  const W = 800, X0 = 190, XMAX = W - 24, lineH = 56, gapH = 14
+  let body = '', y = 18
+  rows.forEach(([group, colour, items]) => {
     const label = new Pix(textWidth(group), 7)
     label.text(group, 0, 0, colour)
     body += `<g transform="translate(28 ${y + 12}) scale(3)" shape-rendering="crispEdges">${label.svg()}</g>`
-    let x = 190
+    let x = X0
     for (const item of items) {
-      const w = Math.max(60, Math.round(item.length * 13.2) + 30)
+      const w = Math.max(60, Math.round(pillText(item)) + 36)
+      if (x > X0 && x + w > XMAX) { x = X0; y += lineH }
       body += `<path fill="${colour}" shape-rendering="crispEdges" d="M${x + 4} ${y}h${w - 8}v4h4v37h-4v4h-${w - 8}v-4h-4v-37h4z"/><path fill="#1c1240" shape-rendering="crispEdges" d="M${x + 4} ${y + 4}h${w - 8}v37h-${w - 8}z"/><text x="${x + w / 2}" y="${y + 31}" text-anchor="middle" font-size="25" fill="${C.cream}">${item}</text>`
       x += w + 10
     }
+    y += lineH + gapH
   })
+  const H = y + 6
   write('toolbox.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${SANS}" role="img" aria-label="${rows.map(([g, , i]) => `${g.toLowerCase()}: ${i.join(', ')}`).join('. ')}"><rect width="${W}" height="${H}" rx="14" fill="${C.night}"/>${body}</svg>`)
 }
 
