@@ -95,7 +95,7 @@ A REST API where software teams report bugs, request features and track them to 
 
 ## ✦ Toolbox
 
-<img src="assets/pixel/toolbox.svg" alt="Languages: TypeScript, JavaScript, Python, Java, C. Frontend: React, Next.js, Vite, TanStack Query, Zod, Recharts. Styling: Tailwind, shadcn/ui, daisyUI, HTML/CSS. Backend: Node.js, Express, FastAPI, Django, Flask, WebSockets, REST APIs. Data: MySQL, PostgreSQL, MongoDB, Prisma, Firebase. DevOps: Docker, GitHub Actions, Vercel, Render, Netlify, Linux. AI: LLM APIs, RAG, AI coding agents. Tools: Git, Vitest, Jest, Postman, Figma, Apps Script." width="100%">
+<img src="assets/pixel/toolbox.svg" alt="Languages: TypeScript, JavaScript, Python, Java, C. Frontend: React, Vite, TanStack Query, Zod, Recharts, MapLibre. Styling: Tailwind, shadcn/ui, daisyUI, HTML/CSS. Backend: Node.js, Express, REST APIs, OpenAPI, JWT. Data: MySQL, PostgreSQL, MongoDB, Prisma, Firebase. DevOps: GitHub Actions, Vercel, Render, Netlify, Linux. Tools: Git, Vitest, Postman, Figma, Apps Script, AI coding agents." width="100%">
 
 <br>
 

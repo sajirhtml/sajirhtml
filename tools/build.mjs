@@ -589,13 +589,12 @@ const pillText = s => [...s].reduce((n, ch) =>
 function toolbox() {
   const rows = [
     ['LANGUAGE', C.cream, ['TypeScript', 'JavaScript', 'Python', 'Java', 'C']],
-    ['FRONTEND', C.pink, ['React', 'Next.js', 'Vite', 'TanStack Query', 'Zod', 'Recharts']],
+    ['FRONTEND', C.pink, ['React', 'Vite', 'TanStack Query', 'Zod', 'Recharts', 'MapLibre']],
     ['STYLING', C.yellow, ['Tailwind', 'shadcn/ui', 'daisyUI', 'HTML/CSS']],
-    ['BACKEND', C.orange, ['Node.js', 'Express', 'FastAPI', 'Django', 'Flask', 'WebSockets', 'REST APIs']],
+    ['BACKEND', C.orange, ['Node.js', 'Express', 'REST APIs', 'OpenAPI', 'JWT']],
     ['DATA', C.cyan, ['MySQL', 'PostgreSQL', 'MongoDB', 'Prisma', 'Firebase']],
-    ['DEVOPS', C.lilac, ['Docker', 'GitHub Actions', 'Vercel', 'Render', 'Netlify', 'Linux']],
-    ['AI', C.rose, ['LLM APIs', 'RAG', 'AI coding agents']],
-    ['TOOLS', C.violet, ['Git', 'Vitest', 'Jest', 'Postman', 'Figma', 'Apps Script']],
+    ['DEVOPS', C.lilac, ['GitHub Actions', 'Vercel', 'Render', 'Netlify', 'Linux']],
+    ['TOOLS', C.violet, ['Git', 'Vitest', 'Postman', 'Figma', 'Apps Script', 'AI coding agents']],
   ]
   const W = 800, X0 = 190, XMAX = W - 24, lineH = 56, gapH = 14
   let body = '', y = 18
